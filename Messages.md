@@ -27,10 +27,10 @@ Current Placeholders are:
 %type% is replaced with global/server changing with what type the player get banned. ( Global - Networkban, Server - Single/Multiple Server Ban )
 %time% is replaced with the time until what date/time the Player is unbanned. ( Replaced with "PERMANENT" when time is "0" )
 
-Please use the placeholders only in this named Messages:
+Please use the placeholders only in the named Messages:
 
-%player% playernotfound, bannotify, unbannotify
+%player% - playernotfound, bannotify, unbannotify
 %by% - bannedscreen, bannotify, unbannotify
 %reason% - bannedscreen, bannotify
 %type% - bannofity, unbannotify
-%time% - bannedscreen
+%time% - bannotify, bannedscreen
