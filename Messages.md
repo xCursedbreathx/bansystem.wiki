@@ -25,7 +25,7 @@ Current Placeholders are:<br/>
 %by% is replaced with the Playername who used the Command.<br/>
 %reason% is replaced with the Reason for the Ban.<br/>
 %type% is replaced with global/server changing with what type the player get banned. ( Global - Networkban, Server - Single/Multiple Server Ban )<br/>
-%time% is replaced with the time until what date/time the Player is unbanned. ( Replaced with "PERMANENT" when time is "0" )<br/>
+%time% is replaced with the time until what date/time the Player is unbanned. Replaced with "PERMANENT" when time is "0" <br/>
 <br/>
 Please use the placeholders only in the named Messages:<br/>
 <br/>
