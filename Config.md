@@ -12,16 +12,17 @@ pass = "bansystem"
 lobbynamecontains = "lobby"
 
 ```
+# MySQL
+host = Server Address of your MySQL/MariaDB Server
 
-MySQL -> host = Server Address of your MySQL/MariaDB Server
+port = The Port of your MySQL/MariaDB Server
 
-MySQL -> port = The Port of your MySQL/MariaDB Server
+database = What Database should be used to store the Data.
 
-MySQL -> database = What Database should be used to store the Data.
+user = Your MySQL Username.
 
-MySQL -> user = Your MySQL Username.
+pass = Your MySQL Password.
 
-MySQL -> pass = Your MySQL Password.
-
-Server -> lobbynamecontains = A Word that your lobby contain inside the velocity config. 
+# Server
+lobbynamecontains = A Word that your lobby contains inside the velocity config. 
 This is used to send the player to the Lobby when he is banned on a Single Server and not the Network.
