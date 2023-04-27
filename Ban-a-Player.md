@@ -1,10 +1,10 @@
 # Permissions:
 
 bansystem.ban to use /netban<br />
-bansystem.<id> to use /netban <playername> <id> <global/server> <servername><br />
+bansystem.id to use /netban playername id global/server servername<br />
 
 # Command:
-/netban <playername> <id> <global/server> <servername> <- Only needed when you have server as third Argument.
+/netban playername id global/server servername <- Only needed when you have server as third Argument.
 
 # Servername Example:
 
