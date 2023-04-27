@@ -17,18 +17,18 @@ bannedscreen = "&cYou are banned from this Server!\n\n&7Reason: &c%reason% \n&7B
 
 ```
 <br/>
-Currently you can only edit this messages planing on changing this in later version.<br/>
-<br/>
-Current Placeholders are:<br/>
-<br/>
+Currently you can only edit this messages planing on changing this in later version.
+
+# Placeholders:
+
 %player% is replaced with the Target Playername.<br/>
 %by% is replaced with the Playername who used the Command.<br/>
 %reason% is replaced with the Reason for the Ban.<br/>
 %type% is replaced with global/server changing with what type the player get banned. ( Global - Networkban, Server - Single/Multiple Server Ban )<br/>
-%time% is replaced with the time until what date/time the Player is unbanned. Replaced with "PERMANENT" when time is "0" <br/>
-<br/>
-Please use the placeholders only in the named Messages:<br/>
-<br/>
+%time% is replaced with the time until what date/time the Player is unbanned. Replaced with "PERMANENT" when time is "0"
+
+# Advise:
+
 %player% - playernotfound, bannotify, unbannotify<br/>
 %by% - bannedscreen, bannotify, unbannotify<br/>
 %reason% - bannedscreen, bannotify<br/>
